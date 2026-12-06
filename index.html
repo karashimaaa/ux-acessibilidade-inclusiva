@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>UX e Acessibilidade — Interface Inclusiva</title>
+</head>
+<body>
+    <header class="topo">
+        <h1>Interface Web Inclusiva</h1>
+        <p>Práticas essenciais de UX e acessibilidade digital</p>
+        <button type="button" id="btn-contraste" onclick="document.body.classList.toggle('alto-contraste')">
+            Alternar alto contraste
+        </button>
+    </header>
+
+    <main class="container">
+        <article class="card">
+            <h2>1. Contraste e legibilidade</h2>
+            <p>Textos com bom contraste entre fundo e letra facilitam a leitura para pessoas com baixa visão ou daltonismo.</p>
+        </article>
+
+        <article class="card">
+            <h2>2. Navegação por teclado</h2>
+            <p>Todos os botões e campos devem ser acessíveis com a tecla Tab e possuir foco visível claro.</p>
+        </article>
+
+        <article class="card">
+            <h2>3. Estrutura semântica e texto alternativo</h2>
+            <p>Títulos organizados e descrições em imagens ajudam leitores de tela a compreender o conteúdo.</p>
+        </article>
+
+        <section class="card formulario" aria-label="Formulário acessível">
+            <h2>Teste rápido de feedback</h2>
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+
+            <label for="mensagem">Comentário ou dúvida</label>
+            <textarea id="mensagem" name="mensagem" rows="3" placeholder="Escreva sua mensagem"></textarea>
+
+            <button type="submit">Enviar feedback</button>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Projeto desenvolvido na unidade: UX e acessibilidade: desenvolvendo interfaces inclusivas</p>
+    </footer>
+</body>
+</html>
